@@ -1,4 +1,17 @@
-# Not So Hardcore
+
+# Why this fork exists 🚩
+
+This fork introduces several changes and fixes:
+
+- **Respawn fix:** Added a respawn button to the death screen (original mod’s respawn did not work).  
+- **Time measurement:** Changed from using game ticks to using system time.  
+- **Config options:** Added in-game config commands to switch time measurement modes and adjust other values.  
+
+---
+
+# Original README
+
+## Not So Hardcore
 Semi-Hardcore Minecraft mod
 
 Hi, welcome to Not So Hardcore mod repository! :D
